@@ -1,0 +1,10 @@
+# NetBeans / Java build artifacts
+build/
+dist/
+nbproject/private/
+*.class
+
+# OS junk
+.DS_Store
+Thumbs.db
+__MACOSX/
